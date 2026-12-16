@@ -44,7 +44,7 @@ email: 'IT.Systemadmin91@gmail.com',
 
   location: 'Saudi Arabia, Abha',
 
-cvPath: `${import.meta.env.BASE_URL}Mohamed-Ibrahim-CV-Final.pdf?v=20261216`,
+cvPath: `${import.meta.env.BASE_URL}Mohamed-Ibrahim-CV-2026.pdf`,
 };
 export const stats = [
   { label: 'Years Experience', value: 5, suffix: '+' },
